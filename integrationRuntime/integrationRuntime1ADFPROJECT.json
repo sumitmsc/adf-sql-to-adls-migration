@@ -1,7 +1,0 @@
-{
-	"name": "integrationRuntime1ADFPROJECT",
-	"properties": {
-		"type": "SelfHosted",
-		"description": "Azure Data Factory (ADF) pipelines and architecture for migrating SQL data to ADLS Gen2."
-	}
-}
