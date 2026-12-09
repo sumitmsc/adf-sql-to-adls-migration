@@ -1,0 +1,12 @@
+{
+	"name": "integrationRuntimeADFsqlToADLS",
+	"properties": {
+		"type": "SelfHosted",
+		"typeProperties": {
+			"linkedInfo": {
+				"resourceId": "/subscriptions/8c6c1ba0-7bf5-4be0-8613-c7418e7d91a4/resourcegroups/rg_dev_edwards/providers/Microsoft.DataFactory/factories/adfdevedwardsprojectdf/integrationruntimes/integrationRuntime1",
+				"authorizationType": "Rbac"
+			}
+		}
+	}
+}
