@@ -1,0 +1,16 @@
+{
+	"name": "adfdevedcentraukproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "9c092d23-d5a8-4a50-82c4-3996953c7729",
+		"tenantId": "03bedeb3-b700-4638-a90d-7723e7faa375"
+	}
+}
