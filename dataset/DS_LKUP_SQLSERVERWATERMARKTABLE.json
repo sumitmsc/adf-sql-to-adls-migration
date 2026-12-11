@@ -1,0 +1,12 @@
+{
+	"name": "DS_LKUP_SQLSERVERWATERMARKTABLE",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "LS_LKUP_SQLSERVERWATERMARKTABLE",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": []
+	}
+}
