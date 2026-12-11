@@ -5,6 +5,11 @@
 			"referenceName": "LS_ADLSSQL_Parquet1",
 			"type": "LinkedServiceReference"
 		},
+		"parameters": {
+			"Table_Name": {
+				"type": "string"
+			}
+		},
 		"annotations": [],
 		"type": "Parquet",
 		"typeProperties": {

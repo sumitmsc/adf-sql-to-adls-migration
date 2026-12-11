@@ -62,7 +62,13 @@
 				"outputs": [
 					{
 						"referenceName": "DS_ADLSSQL_Parquet1",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"Table_Name": {
+								"value": "@pipeline().parameters.TableName",
+								"type": "Expression"
+							}
+						}
 					}
 				]
 			},
@@ -82,6 +88,10 @@
 				},
 				"userProperties": [],
 				"typeProperties": {
+					"pipeline": {
+						"referenceName": "Child Pipeline Stored Procedure",
+						"type": "PipelineReference"
+					},
 					"waitOnCompletion": true
 				}
 			}
