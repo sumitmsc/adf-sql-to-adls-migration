@@ -2,7 +2,7 @@
 	"name": "DS_LKUP_MAX_VALUE",
 	"properties": {
 		"linkedServiceName": {
-			"referenceName": "LS_ONPrem_SqlServer_DW",
+			"referenceName": "LS_LKUP_MAX_VALUE",
 			"type": "LinkedServiceReference"
 		},
 		"parameters": {
