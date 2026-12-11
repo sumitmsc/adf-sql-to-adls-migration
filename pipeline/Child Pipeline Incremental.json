@@ -29,12 +29,18 @@
 				"inputs": [
 					{
 						"referenceName": "DS_LKUP_MAX_VALUE",
-						"type": "DatasetReference"
+						"type": "DatasetReference",
+						"parameters": {
+							"SchemaName": {
+								"value": "@pipeline().parameters.TableName",
+								"type": "Expression"
+							}
+						}
 					}
 				]
 			},
 			{
-				"name": "Execute Pipeline1",
+				"name": "EXEC_UPDATE_WATERMARK",
 				"type": "ExecutePipeline",
 				"dependsOn": [
 					{
