@@ -1,0 +1,22 @@
+{
+	"name": "LS_LKUP_SQLSERVERWATERMARKTABLE",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"description": "We are looking in sqlserver watermark table",
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": ".\\SQLEXPRESS",
+			"database": "SQLMigration",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "AzureTesting",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIzNzBkMDgwNC1lMmQyLTQxZGYtOTc0Yy01NWQzMTE1OWY0ZDgiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntimeADFsqlToADLS",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
