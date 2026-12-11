@@ -1,0 +1,21 @@
+{
+	"name": "LS_ONPrem_SqlServer_DW",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "SqlServer",
+		"typeProperties": {
+			"server": ".\\SQLEXPRESS",
+			"database": "SQLMigration",
+			"encrypt": "optional",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "AzureTesting",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiI0M2M4M2UwMS02M2RkLTQ1NzgtYWI3OS0wZDdlYTZhYWY4MzIiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "integrationRuntimeADFsqlToADLS",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}
