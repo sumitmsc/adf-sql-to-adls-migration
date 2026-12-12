@@ -78,7 +78,7 @@
 										"type": "Expression"
 									},
 									"LastLoadValue": {
-										"value": "@item().LastLoadValue",
+										"value": "@string(item().LastLoadValue)",
 										"type": "Expression"
 									}
 								}
