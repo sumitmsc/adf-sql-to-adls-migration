@@ -1,0 +1,60 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adfdevedcentraukproject"
+		},
+		"LS_LKUP_MAX_VALUE_password": {
+			"value": ""
+		},
+		"LS_LKUP_SQLSERVERWATERMARKTABLE_password": {
+			"value": ""
+		},
+		"LS_ADLSSQL_Parquet1_accountKey": {
+			"value": ""
+		},
+		"LS_ONPrem_SqlServer_DW_password": {
+			"value": ""
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_server": {
+			"value": "SS\\SQLEXPRESS"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_database": {
+			"value": "SQLMigration"
+		},
+		"LS_LKUP_MAX_VALUE_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"integrationRuntimeADFsqlToADLS_properties_typeProperties_linkedInfo_resourceId": {
+			"value": "/subscriptions/8c6c1ba0-7bf5-4be0-8613-c7418e7d91a4/resourcegroups/rg_dev_edwards/providers/Microsoft.DataFactory/factories/adfdevedwardsprojectdf/integrationruntimes/integrationRuntime1"
+		},
+		"LS_LKUP_SQLSERVERWATERMARKTABLE_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_LKUP_SQLSERVERWATERMARKTABLE_properties_typeProperties_database": {
+			"value": "SQLMigration"
+		},
+		"LS_LKUP_SQLSERVERWATERMARKTABLE_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"LS_ADLSSQL_Parquet1_properties_typeProperties_url": {
+			"value": "https://adlsdevedcentraukproject.dfs.core.windows.net/"
+		},
+		"LS_ONPrem_SqlServer_DW_properties_typeProperties_server": {
+			"value": ".\\SQLEXPRESS"
+		},
+		"LS_ONPrem_SqlServer_DW_properties_typeProperties_database": {
+			"value": "SQLMigration"
+		},
+		"LS_ONPrem_SqlServer_DW_properties_typeProperties_userName": {
+			"value": "AzureTesting"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
